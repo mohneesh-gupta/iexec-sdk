@@ -1,8 +1,6 @@
-![iExec SDK logo](./iexec_sdk_logo.jpg)
+![MG Blockchain SDK logo](./mg_sdk_logo.png)
 
-# iExec SDK
-
-[![npm version](https://badge.fury.io/js/iexec.svg)](https://www.npmjs.com/package/iexec) [![npm version](https://img.shields.io/npm/dm/iexec.svg)](https://www.npmjs.com/package/iexec) [![license](https://img.shields.io/github/license/iExecBlockchainComputing/iexec-sdk.svg)](LICENSE) [![Twitter Follow](https://img.shields.io/twitter/follow/iex_ec.svg?style=social&label=Follow)](https://twitter.com/iex_ec)
+# MG Blockchain SDK
 
 The iExec SDK is a CLI and a JS library that allows easy interactions with iExec decentralized marketplace in order to run off-chain computations.
 
@@ -72,6 +70,16 @@ Run tests when the stack is up
 ```sh
 npm run test
 ```
+>hn to mai hnf kjjfk  dio ky kar ra kj
+>knkddksds  s
+>
+> **Fork of [iExec SDK](https://github.com/iExecBlockchainComputing/iexec-sdk) — forked and modified by [Mohneesh Gupta](https://github.com/mohneesh-gupta)**
+>
+Original project by [iExecBlockchainComputing](https://github.com/iExecBlockchainComputing). Licensed under [Apache 2.0](LICENSE).
+
+[![license](https://img.shields.io/github/license/mohneesh-gupta/iexec-sdk.svg)](LICENSE) [![GitHub](https://img.shields.io/badge/GitHub-mohneesh--gupta-blue?logo=github)](https://github.com/mohneesh-gupta)
+>
+>yeah that is fine to do thhat efkj
 
 ## Changelog
 

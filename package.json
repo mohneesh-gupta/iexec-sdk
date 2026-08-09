@@ -1,7 +1,7 @@
 {
-  "name": "iexec",
+  "name": "mg-iexec-sdk",
   "version": "9.0.1",
-  "description": "iExec SDK",
+  "description": "MG Blockchain SDK — a fork of iExec SDK by Mohneesh Gupta",
   "bin": {
     "iexec": "dist/esm/cli/cmd/iexec.js"
   },
@@ -176,14 +176,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/iExecBlockchainComputing/iexec-sdk.git"
+    "url": "git+https://github.com/mohneesh-gupta/iexec-sdk.git"
   },
-  "author": "iExec",
+  "author": "Mohneesh Gupta <https://github.com/mohneesh-gupta>",
   "license": "Apache-2.0",
   "bugs": {
-    "url": "https://github.com/iExecBlockchainComputing/iexec-sdk/issues"
+    "url": "https://github.com/mohneesh-gupta/iexec-sdk/issues"
   },
-  "homepage": "https://github.com/iExecBlockchainComputing/iexec-sdk#readme",
+  "homepage": "https://github.com/mohneesh-gupta/iexec-sdk#readme",
   "dependencies": {
     "@multiformats/multiaddr": "^13.0.1",
     "@types/bn.js": "^5.2.0",
